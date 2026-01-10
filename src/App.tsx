@@ -1,11 +1,286 @@
-
+import { Button } from '@/components/ui/button'
+import { Card } from '@/components/ui/card'
+import { Check, Lock, Shield, Zap, CreditCard } from 'lucide-react'
 
 function App() {
   return (
-    <div className="min-h-screen bg-background flex items-center justify-center">
-      <h1 className="text-4xl font-bold">Lasy App</h1>
+    <div className="min-h-screen bg-white">
+      {/* SEÇÃO 1 - HERO */}
+      <section className="container mx-auto px-4 py-16 md:py-24 text-center">
+        <div className="animate-pulse-gentle mb-8">
+          <span className="text-8xl md:text-9xl">💸</span>
+        </div>
+
+        <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#2E865F] mb-4 max-w-5xl mx-auto leading-tight">
+          Descubra para onde seu dinheiro vai e organize sua vida financeira em apenas 15 minutos
+        </h1>
+
+        <p className="text-xl md:text-2xl text-gray-700 mb-8">
+          — sem planilhas.
+        </p>
+
+        <Card className="max-w-3xl mx-auto p-6 md:p-8 mb-8 shadow-lg">
+          <p className="text-lg md:text-xl text-gray-800 leading-relaxed">
+            O <span className="text-[#2E865F] font-semibold">FinanceControl</span> é o app simples, visual e automático que organiza seus gastos mesmo se você <span className="underline">nunca conseguiu se organizar antes</span>.
+          </p>
+        </Card>
+
+        <Button
+          size="lg"
+          className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
+        >
+          🚀 Quero Começar Agora
+        </Button>
+      </section>
+
+      {/* SEÇÃO 2 - DOR / PROBLEMA */}
+      <section className="bg-gray-50 py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            😣 Você sente que seu dinheiro simplesmente… <span className="text-red-500">some?</span>
+          </h2>
+
+          <div className="max-w-4xl mx-auto space-y-6">
+            <Card className="p-6 md:p-8 border-l-4 border-red-400 shadow-md hover:shadow-lg transition-shadow">
+              <p className="text-lg md:text-xl text-gray-800">
+                Você já tentou usar planilhas e se estressou com fórmulas, colunas e confusão?
+              </p>
+            </Card>
+
+            <Card className="p-6 md:p-8 border-l-4 border-red-400 shadow-md hover:shadow-lg transition-shadow">
+              <p className="text-lg md:text-xl text-gray-800">
+                Você começa animado, mas no meio do caminho desiste porque tudo fica confuso demais?
+              </p>
+            </Card>
+
+            <Card className="p-6 md:p-8 border-l-4 border-red-400 shadow-md hover:shadow-lg transition-shadow">
+              <p className="text-lg md:text-xl text-gray-800">
+                E todo mês é a mesma coisa: gasta mais do que imaginava e só percebe tarde demais?
+              </p>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* SEÇÃO 3 - RESPIRA */}
+      <section className="py-16 md:py-24 bg-[#EAFBF3]">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-8">
+            💚 Respira.
+          </h2>
+
+          <p className="text-lg md:text-2xl text-gray-800 max-w-4xl mx-auto leading-relaxed">
+            A maioria das pessoas passa por isso não por falta de esforço, mas por falta de uma <span className="font-bold underline text-[#2E865F]">ferramenta que seja realmente fácil de usar</span>.
+          </p>
+        </div>
+      </section>
+
+      {/* SEÇÃO 4 - A SOLUÇÃO */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            💡 A Solução Simples e Direta
+          </h2>
+
+          <div className="max-w-4xl mx-auto space-y-6">
+            <Card className="p-6 md:p-8 bg-[#2E865F] text-white shadow-xl">
+              <p className="text-lg md:text-2xl text-center leading-relaxed">
+                O FinanceControl organiza seus gastos automaticamente — sem fórmulas, sem planilhas, sem complicação.
+              </p>
+            </Card>
+
+            <Card className="p-6 md:p-8 shadow-lg">
+              <p className="text-lg md:text-xl text-gray-800 text-center">
+                Em poucos dias, você começa a enxergar padrões de gastos que antes passavam despercebidos.
+              </p>
+            </Card>
+
+            <Card className="p-6 md:p-8 bg-[#E6F7ED] border-2 border-[#2E865F] shadow-lg">
+              <p className="text-xl md:text-2xl font-semibold text-[#2E865F] text-center">
+                Essa clareza muda tudo.
+              </p>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* SEÇÃO 5 - BENEFÍCIOS CONCRETOS */}
+      <section className="bg-gray-50 py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            ⭐ Benefícios Concretos
+          </h2>
+
+          <div className="max-w-4xl mx-auto space-y-4">
+            {[
+              'Você sabe exatamente quanto gastou em cada categoria',
+              'Você não depende mais da memória',
+              'Você evita gastos impulsivos porque sempre sabe seu limite',
+              'Você não precisa somar nada manualmente',
+              'Você tem clareza antes de gastar — não depois',
+              'Você reduz a ansiedade ao abrir extratos'
+            ].map((benefit, index) => (
+              <Card key={index} className="p-6 md:p-8 border-l-4 border-[#2E865F] shadow-md hover:shadow-lg transition-all hover:translate-x-2 duration-300">
+                <div className="flex items-start gap-4">
+                  <Check className="w-6 h-6 md:w-7 md:h-7 text-[#2E865F] flex-shrink-0 mt-1" strokeWidth={3} />
+                  <p className="text-lg md:text-xl text-gray-800">
+                    {benefit}
+                  </p>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SEÇÃO 6 - DEPOIMENTOS */}
+      <section className="py-16 md:py-24">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            💬 O Que Nossos Usuários Dizem
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+            {[
+              {
+                text: 'Eu sempre tentei organizar meu dinheiro em planilhas, mas me estressava toda vez. Com o FinanceControl eu só coloco as despesas e pronto. Ele faz tudo sozinho!',
+                author: 'Bruna, 22 anos'
+              },
+              {
+                text: 'Pela primeira vez eu sei quanto posso gastar sem aperto. Agora eu tenho um limite claro, organizado e visual.',
+                author: 'Matheus, 24 anos'
+              },
+              {
+                text: 'Desistia sempre no terceiro dia. Com o FinanceControl é tudo automático e visual. Em 5 minutos entendi tudo.',
+                author: 'Camila, 27 anos'
+              },
+              {
+                text: 'Eu tinha muito gasto invisível. Identifiquei mais de R$ 500 por mês só com o app.',
+                author: 'Lucas, 32 anos'
+              },
+              {
+                text: 'Eu não gosto de números, mas aqui é tudo tão visual que até eu consigo.',
+                author: 'Dani, 19 anos'
+              }
+            ].map((testimonial, index) => (
+              <Card key={index} className="p-6 md:p-8 shadow-lg hover:shadow-xl transition-shadow">
+                <div className="flex gap-1 mb-4 justify-center">
+                  {[...Array(5)].map((_, i) => (
+                    <span key={i} className="text-yellow-500 text-xl">⭐</span>
+                  ))}
+                </div>
+                <p className="text-gray-800 mb-4 leading-relaxed">
+                  "{testimonial.text}"
+                </p>
+                <p className="text-[#2E865F] font-semibold text-center">
+                  — {testimonial.author}
+                </p>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SEÇÃO 7 - OFERTA ESPECIAL */}
+      <section className="py-16 md:py-24 bg-gradient-to-br from-[#2E865F] to-[#246d4d]">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-12">
+            ⏳ Oferta Especial de Lançamento
+          </h2>
+
+          <Card className="max-w-2xl mx-auto p-8 md:p-12 shadow-2xl">
+            <div className="mb-6">
+              <p className="text-gray-500 text-xl md:text-2xl line-through mb-2">
+                R$ 67,00
+              </p>
+              <p className="text-[#2E865F] text-5xl md:text-7xl font-bold">
+                R$ 37,00
+              </p>
+            </div>
+
+            <Button
+              size="lg"
+              className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-xl md:text-2xl px-12 py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 w-full md:w-auto mb-6"
+            >
+              🔒 Quero Começar Agora
+            </Button>
+
+            <p className="text-gray-600 text-base md:text-lg">
+              Se ainda estiver R$ 37,00, aproveite agora — esse valor é temporário.
+            </p>
+          </Card>
+        </div>
+      </section>
+
+      {/* SEÇÃO 8 - IMAGINE ISSO */}
+      <section className="py-16 md:py-24 bg-[#F5F3FF]">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-12">
+            ✨ Imagine isso…
+          </h2>
+
+          <Card className="max-w-3xl mx-auto p-8 md:p-12 border-2 border-purple-200 shadow-xl">
+            <p className="text-lg md:text-2xl text-gray-800 leading-relaxed mb-6">
+              Imagine abrir seu aplicativo do banco e finalmente entender para onde seu dinheiro está indo…
+            </p>
+
+            <div className="space-y-3 text-xl md:text-2xl font-semibold">
+              <p>Sem culpa.</p>
+              <p>Sem confusão.</p>
+              <p>Sem planilhas.</p>
+            </div>
+
+            <p className="text-lg md:text-2xl text-gray-800 leading-relaxed mt-6">
+              Apenas clareza, controle e leveza financeira.
+            </p>
+          </Card>
+        </div>
+      </section>
+
+      {/* SEÇÃO 9 - CHAMADA FINAL */}
+      <section className="py-16 md:py-24 bg-white">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-8">
+            🟢 Chamada Final
+          </h2>
+
+          <p className="text-xl md:text-2xl text-gray-800 mb-8">
+            👉 Clique no botão abaixo e comece sua organização financeira agora mesmo.
+          </p>
+
+          <Button
+            size="lg"
+            className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-xl md:text-2xl px-12 py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 mb-8"
+          >
+            <Lock className="w-6 h-6 mr-2" />
+            Quero Acessar o FinanceControl
+          </Button>
+
+          <div className="flex flex-wrap justify-center items-center gap-6 md:gap-8 text-gray-600 text-sm md:text-base">
+            <div className="flex items-center gap-2">
+              <Shield className="w-5 h-5 text-[#2E865F]" />
+              <span>Pagamento seguro</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Zap className="w-5 h-5 text-[#2E865F]" />
+              <span>Acesso imediato</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <CreditCard className="w-5 h-5 text-[#2E865F]" />
+              <span>Dados protegidos</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FOOTER */}
+      <footer className="bg-gray-900 text-white py-8 text-center">
+        <p className="text-sm md:text-base">
+          © 2026 FinanceControl - Todos os direitos reservados
+        </p>
+      </footer>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
