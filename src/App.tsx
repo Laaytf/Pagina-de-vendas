@@ -8,7 +8,7 @@ function App() {
       {/* SEÇÃO 1 - HERO */}
       <section className="container mx-auto px-4 py-16 md:py-24 text-center">
         <div className="animate-pulse-gentle mb-8">
-          <span className="text-8xl md:text-9xl">💸</span>
+          <span className="text-6xl md:text-7xl">💸</span>
         </div>
 
         <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#2E865F] mb-4 max-w-5xl mx-auto leading-tight">
