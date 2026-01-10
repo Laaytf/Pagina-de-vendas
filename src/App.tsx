@@ -184,11 +184,15 @@ function App() {
       {/* SEÇÃO 7 - OFERTA ESPECIAL */}
       <section className="py-16 md:py-24 bg-gradient-to-br from-[#2E865F] to-[#246d4d]">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
             ⏳ Oferta Especial de Lançamento
           </h2>
 
-          <Card className="max-w-2xl mx-auto p-8 md:p-12 shadow-2xl">
+          <p className="text-lg md:text-xl text-white mb-12">
+            📌 Preço exclusivo para os primeiros 100 usuários.
+          </p>
+
+          <Card className="max-w-2xl mx-auto p-8 md:p-12 bg-white rounded-[20px] shadow-lg">
             <div className="mb-6">
               <p className="text-gray-500 text-xl md:text-2xl line-through mb-2">
                 R$ 67,00
