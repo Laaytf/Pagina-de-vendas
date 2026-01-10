@@ -182,17 +182,17 @@ function App() {
       </section>
 
       {/* SEÇÃO 7 - OFERTA ESPECIAL */}
-      <section className="py-16 md:py-24 bg-gradient-to-br from-[#2E865F] to-[#246d4d]">
+      <section className="py-16 md:py-24 bg-gradient-to-br from-[#3AA776] to-[#247A57]">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
             ⏳ Oferta Especial de Lançamento
           </h2>
 
-          <p className="text-lg md:text-xl text-white mb-12">
+          <p className="text-lg md:text-xl text-white mb-16">
             📌 Preço exclusivo para os primeiros 100 usuários.
           </p>
 
-          <Card className="max-w-2xl mx-auto p-8 md:p-12 bg-white rounded-[20px] shadow-lg">
+          <Card className="max-w-2xl mx-auto p-10 md:p-14 pb-12 md:pb-16 bg-white rounded-[20px] border border-[#E3E3E3]" style={{ boxShadow: '0 4px 16px rgba(0,0,0,0.1)' }}>
             <div className="mb-6">
               <p className="text-gray-500 text-xl md:text-2xl line-through mb-2">
                 R$ 67,00
@@ -204,7 +204,8 @@ function App() {
 
             <Button
               size="lg"
-              className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-xl md:text-2xl px-12 py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 w-full md:w-auto mb-6"
+              className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-xl md:text-2xl px-12 py-10 rounded-[30px] transition-all duration-300 transform hover:scale-105 w-full md:w-auto mb-6"
+              style={{ boxShadow: '0 6px 16px rgba(46,134,95,0.25)' }}
             >
               🔒 Quero Começar Agora
             </Button>
