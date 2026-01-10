@@ -184,11 +184,11 @@ function App() {
       {/* SEÇÃO 7 - OFERTA ESPECIAL */}
       <section className="py-16 md:py-24 bg-gradient-to-br from-[#3AA776] to-[#247A57]">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">
             ⏳ Oferta Especial de Lançamento
           </h2>
 
-          <p className="text-lg md:text-xl text-white mb-16">
+          <p className="text-lg md:text-xl text-white mb-12">
             📌 Preço exclusivo para os primeiros 100 usuários.
           </p>
 
@@ -204,10 +204,9 @@ function App() {
 
             <Button
               size="lg"
-              className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-xl md:text-2xl px-12 py-10 rounded-[30px] transition-all duration-300 transform hover:scale-105 w-full md:w-auto mb-6"
-              style={{ boxShadow: '0 6px 16px rgba(46,134,95,0.25)' }}
+              className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 mb-6"
             >
-              🔒 Quero Começar Agora
+              🚀 Quero Começar Agora
             </Button>
 
             <p className="text-gray-600 text-base md:text-lg">
