@@ -259,8 +259,7 @@ function App() {
             size="lg"
             className="bg-[#11A87A] hover:bg-[#0d8a63] text-white text-xl md:text-2xl px-12 py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 mb-8"
           >
-            <Lock className="w-6 h-6 mr-2" />
-            Quero Acessar o FinanceControl
+            🚀 Quero Começar Agora
           </Button>
 
           <div className="flex flex-wrap justify-center items-center gap-6 md:gap-8 text-gray-600 text-sm md:text-base">
