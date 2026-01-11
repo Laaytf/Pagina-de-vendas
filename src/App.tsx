@@ -182,7 +182,7 @@ function App() {
       </section>
 
       {/* SEÇÃO 7 - OFERTA ESPECIAL */}
-      <section className="py-16 md:py-24 bg-gradient-to-br from-[#3AA776] to-[#247A57]">
+      <section className="py-16 md:py-24 bg-gradient-to-br from-[#2ECC71] to-[#27AE60]">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">
             ⏳ Oferta Especial de Lançamento
@@ -204,9 +204,10 @@ function App() {
 
             <Button
               size="lg"
-              className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 mb-6"
+              className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-3xl shadow-xl transition-all duration-200 transform hover:scale-[1.03] hover:shadow-2xl mb-6 flex items-center justify-center gap-2 mx-auto"
             >
-              🚀 Quero Começar Agora
+              <Lock className="w-5 h-5" />
+              Quero Começar Agora
             </Button>
 
             <p className="text-gray-600 text-base md:text-lg">
