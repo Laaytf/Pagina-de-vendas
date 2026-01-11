@@ -6,31 +6,33 @@ function App() {
   return (
     <div className="min-h-screen bg-white">
       {/* SEÇÃO 1 - HERO */}
-      <section className="container mx-auto px-4 py-16 md:py-24 text-center">
-        <div className="animate-pulse-gentle mb-8">
-          <span className="text-6xl md:text-7xl">💸</span>
-        </div>
+      <section className="bg-[#E9FAF1] py-16 md:py-24">
+        <div className="container mx-auto px-4 text-center">
+          <div className="animate-pulse-gentle mb-8">
+            <span className="text-6xl md:text-7xl">💸</span>
+          </div>
 
-        <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#2E865F] mb-4 max-w-5xl mx-auto leading-tight">
-          Descubra para onde seu dinheiro vai e organize sua vida financeira em apenas 15 minutos
-        </h1>
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#11A87A] mb-4 max-w-5xl mx-auto leading-tight">
+            Descubra para onde seu dinheiro vai e organize sua vida financeira em apenas 15 minutos
+          </h1>
 
-        <p className="text-xl md:text-2xl text-gray-700 mb-8">
-          — sem planilhas.
-        </p>
-
-        <Card className="max-w-3xl mx-auto p-6 md:p-8 mb-8 shadow-lg">
-          <p className="text-lg md:text-xl text-gray-800 leading-relaxed">
-            O <span className="text-[#2E865F] font-semibold">FinanceControl</span> é o app simples, visual e automático que organiza seus gastos mesmo se você <span className="underline">nunca conseguiu se organizar antes</span>.
+          <p className="text-xl md:text-2xl text-gray-700 mb-8">
+            — sem planilhas.
           </p>
-        </Card>
 
-        <Button
-          size="lg"
-          className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
-        >
-          🚀 Quero Começar Agora
-        </Button>
+          <Card className="max-w-3xl mx-auto p-6 md:p-8 mb-8 border-0 rounded-[32px]" style={{ boxShadow: '0 4px 16px rgba(0,0,0,0.06)' }}>
+            <p className="text-lg md:text-xl text-gray-800 leading-relaxed">
+              O <span className="text-[#11A87A] font-semibold">FinanceControl</span> é o app simples, visual e automático que organiza seus gastos mesmo se você <span className="underline">nunca conseguiu se organizar antes</span>.
+            </p>
+          </Card>
+
+          <Button
+            size="lg"
+            className="bg-[#11A87A] hover:bg-[#0d8a63] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
+          >
+            🚀 Quero Começar Agora
+          </Button>
+        </div>
       </section>
 
       {/* SEÇÃO 2 - DOR / PROBLEMA */}
@@ -70,7 +72,7 @@ function App() {
           </h2>
 
           <p className="text-lg md:text-2xl text-gray-800 max-w-4xl mx-auto leading-relaxed">
-            A maioria das pessoas passa por isso não por falta de esforço, mas por falta de uma <span className="font-bold underline text-[#2E865F]">ferramenta que seja realmente fácil de usar</span>.
+            A maioria das pessoas passa por isso não por falta de esforço, mas por falta de uma <span className="font-bold underline text-[#11A87A]">ferramenta que seja realmente fácil de usar</span>.
           </p>
         </div>
       </section>
@@ -83,7 +85,7 @@ function App() {
           </h2>
 
           <div className="max-w-4xl mx-auto space-y-6">
-            <Card className="p-6 md:p-8 bg-[#2E865F] text-white shadow-xl">
+            <Card className="p-6 md:p-8 bg-[#11A87A] text-white shadow-xl">
               <p className="text-lg md:text-2xl text-center leading-relaxed">
                 O FinanceControl organiza seus gastos automaticamente — sem fórmulas, sem planilhas, sem complicação.
               </p>
@@ -95,8 +97,8 @@ function App() {
               </p>
             </Card>
 
-            <Card className="p-6 md:p-8 bg-[#E6F7ED] border-2 border-[#2E865F] shadow-lg">
-              <p className="text-xl md:text-2xl font-semibold text-[#2E865F] text-center">
+            <Card className="p-6 md:p-8 bg-[#E6F7ED] border-2 border-[#11A87A] shadow-lg">
+              <p className="text-xl md:text-2xl font-semibold text-[#11A87A] text-center">
                 Essa clareza muda tudo.
               </p>
             </Card>
@@ -120,9 +122,9 @@ function App() {
               'Você tem clareza antes de gastar — não depois',
               'Você reduz a ansiedade ao abrir extratos'
             ].map((benefit, index) => (
-              <Card key={index} className="p-6 md:p-8 border-l-4 border-[#2E865F] shadow-md hover:shadow-lg transition-all hover:translate-x-2 duration-300">
+              <Card key={index} className="p-6 md:p-8 border-l-4 border-[#11A87A] shadow-md hover:shadow-lg transition-all hover:translate-x-2 duration-300">
                 <div className="flex items-start gap-4">
-                  <Check className="w-6 h-6 md:w-7 md:h-7 text-[#2E865F] flex-shrink-0 mt-1" strokeWidth={3} />
+                  <Check className="w-6 h-6 md:w-7 md:h-7 text-[#11A87A] flex-shrink-0 mt-1" strokeWidth={3} />
                   <p className="text-lg md:text-xl text-gray-800">
                     {benefit}
                   </p>
@@ -172,7 +174,7 @@ function App() {
                 <p className="text-gray-800 mb-4 leading-relaxed">
                   "{testimonial.text}"
                 </p>
-                <p className="text-[#2E865F] font-semibold text-center">
+                <p className="text-[#11A87A] font-semibold text-center">
                   — {testimonial.author}
                 </p>
               </Card>
@@ -182,7 +184,7 @@ function App() {
       </section>
 
       {/* SEÇÃO 7 - OFERTA ESPECIAL */}
-      <section className="py-16 md:py-24 bg-gradient-to-br from-[#2ECC71] to-[#27AE60]">
+      <section className="py-16 md:py-24 bg-gradient-to-br from-[#1DD19F] to-[#0d8a63]">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-8">
             ⏳ Oferta Especial de Lançamento
@@ -197,14 +199,14 @@ function App() {
               <p className="text-gray-500 text-xl md:text-2xl line-through mb-2">
                 R$ 67,00
               </p>
-              <p className="text-[#2E865F] text-5xl md:text-7xl font-bold">
+              <p className="text-[#11A87A] text-5xl md:text-7xl font-bold">
                 R$ 37,00
               </p>
             </div>
 
             <Button
               size="lg"
-              className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-3xl shadow-xl transition-all duration-200 transform hover:scale-[1.03] hover:shadow-2xl mb-6 flex items-center justify-center gap-2 mx-auto"
+              className="bg-[#11A87A] hover:bg-[#0d8a63] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-3xl shadow-xl transition-all duration-200 transform hover:scale-[1.03] hover:shadow-2xl mb-6 flex items-center justify-center gap-2 mx-auto"
             >
               <Lock className="w-5 h-5" />
               Quero Começar Agora
@@ -255,7 +257,7 @@ function App() {
 
           <Button
             size="lg"
-            className="bg-[#2E865F] hover:bg-[#246d4d] text-white text-xl md:text-2xl px-12 py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 mb-8"
+            className="bg-[#11A87A] hover:bg-[#0d8a63] text-white text-xl md:text-2xl px-12 py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 mb-8"
           >
             <Lock className="w-6 h-6 mr-2" />
             Quero Acessar o FinanceControl
@@ -263,15 +265,15 @@ function App() {
 
           <div className="flex flex-wrap justify-center items-center gap-6 md:gap-8 text-gray-600 text-sm md:text-base">
             <div className="flex items-center gap-2">
-              <Shield className="w-5 h-5 text-[#2E865F]" />
+              <Shield className="w-5 h-5 text-[#11A87A]" />
               <span>Pagamento seguro</span>
             </div>
             <div className="flex items-center gap-2">
-              <Zap className="w-5 h-5 text-[#2E865F]" />
+              <Zap className="w-5 h-5 text-[#11A87A]" />
               <span>Acesso imediato</span>
             </div>
             <div className="flex items-center gap-2">
-              <CreditCard className="w-5 h-5 text-[#2E865F]" />
+              <CreditCard className="w-5 h-5 text-[#11A87A]" />
               <span>Dados protegidos</span>
             </div>
           </div>
