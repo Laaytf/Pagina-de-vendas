@@ -12,7 +12,7 @@ function App() {
             <span className="text-6xl md:text-7xl">💸</span>
           </div>
 
-          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#11A87A] mb-4 max-w-5xl mx-auto leading-tight">
+          <h1 className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#0d8a63] mb-4 max-w-5xl mx-auto leading-tight">
             Descubra para onde seu dinheiro vai e organize sua vida financeira em apenas 15 minutos
           </h1>
 
@@ -20,7 +20,7 @@ function App() {
             — sem planilhas.
           </p>
 
-          <Card className="max-w-3xl mx-auto p-6 md:p-8 mb-8 border-0 rounded-[32px]" style={{ boxShadow: '0 4px 16px rgba(0,0,0,0.06)' }}>
+          <Card className="max-w-3xl mx-auto p-6 md:p-8 mb-8 border-0 rounded-[32px] bg-white" style={{ boxShadow: '0 4px 16px rgba(0,0,0,0.06)' }}>
             <p className="text-lg md:text-xl text-gray-800 leading-relaxed">
               O <span className="text-[#11A87A] font-semibold">FinanceControl</span> é o app simples, visual e automático que organiza seus gastos mesmo se você <span className="underline">nunca conseguiu se organizar antes</span>.
             </p>
