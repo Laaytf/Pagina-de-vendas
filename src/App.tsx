@@ -26,7 +26,7 @@ function App() {
             </p>
           </Card>
 
-          <div className="max-w-2xl mx-auto mb-10">
+          <div className="max-w-md mx-auto mb-10">
             <img
               src="https://pub-c0bfb119504542e0b2e6ebc8f6b3b1df.r2.dev/user-uploads/user_377b4b7ENZFylLYlrtdiIxEJZ5G/6147edc0-c1e3-4205-8d41-5b606f873e48.jpeg"
               alt="FinanceControl App Preview"
