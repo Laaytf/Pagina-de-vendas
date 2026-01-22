@@ -37,8 +37,11 @@ function App() {
           <Button
             size="lg"
             className="bg-[#11A87A] hover:bg-[#0d8a63] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
+            asChild
           >
-            🚀 Quero Começar Agora
+            <a href="https://pay.hotmart.com/U104006678J?checkoutMode=10" target="_blank" rel="noopener noreferrer">
+              🚀 Quero Começar Agora
+            </a>
           </Button>
         </div>
       </section>
@@ -215,9 +218,12 @@ function App() {
             <Button
               size="lg"
               className="bg-[#11A87A] hover:bg-[#0d8a63] text-white text-lg md:text-xl px-8 md:px-12 py-6 md:py-8 rounded-3xl shadow-xl transition-all duration-200 transform hover:scale-[1.03] hover:shadow-2xl mb-6 flex items-center justify-center gap-2 mx-auto"
+              asChild
             >
-              <Lock className="w-5 h-5" />
-              Quero Começar Agora
+              <a href="https://pay.hotmart.com/U104006678J?checkoutMode=10" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2">
+                <Lock className="w-5 h-5" />
+                Quero Começar Agora
+              </a>
             </Button>
 
             <p className="text-gray-600 text-base md:text-lg">
@@ -266,8 +272,11 @@ function App() {
           <Button
             size="lg"
             className="bg-[#11A87A] hover:bg-[#0d8a63] text-white text-xl md:text-2xl px-12 py-8 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 mb-8"
+            asChild
           >
-            🚀 Quero Começar Agora
+            <a href="https://pay.hotmart.com/U104006678J?checkoutMode=10" target="_blank" rel="noopener noreferrer">
+              🚀 Quero Começar Agora
+            </a>
           </Button>
 
           <div className="flex flex-wrap justify-center items-center gap-6 md:gap-8 text-gray-600 text-sm md:text-base">
